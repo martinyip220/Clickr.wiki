@@ -1,11 +1,13 @@
-# New account creation, login, log out, and guest/demo log in
+Apertr is a an image hosting and sharing site. Share your views with the world today!
+
+## New account creation, login, log out, and guest/demo log in
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log-in to try the site.
 * Logged-in users are directed to the explore page with seeded images on display. 
 * Logged-out users are directed to the splash page where they can log in again to use the site.
 
-# Photos
+## Photos
 
 * Logged in users are able to view all photos that exist on the explore page. 
 * Logged in users are able to create their own photo post.
@@ -13,21 +15,21 @@
 * Logged in users are able to edit photo posts if they are the owner of the photo.
 * Logged in users are able to delete their photo and have it removed from the site including the explore page.
 
-# Albums
+## Albums
 
 * Logged in users are create albums with a name and an optional description to store group their photos in.
 * Logged in users are able to view all the albums that they made.
 * Logged in users are able to edit the name of their own album and description.
 * Logged in users are able to delete their albums but doing so, would not delete the album's contents. 
 
-# Comments
+## Comments
 
 * Logged in users are able leave comments on their own posts and other posts in the explore page.
 * Logged in users are able to view all comments on all posts.
 * Logged in users are able to edit the comments that they posted.
 * Logged in users are able to delete comments that they posted.
 
-# Tags 
+## Tags 
 
 * Logged in users are able to view the tags associated with photos if there are any.
 * Logged in users are able to add tags on photos that they posted.
@@ -36,7 +38,7 @@
 
 # Bonus Features
 
-# Favorites 
+## Favorites 
 
 * Logged in users are able to click on a button to add that photo to their "favorites" album.
 * Logged in users are able to remove a photo from their "favorites" album by clicking on a button. 
