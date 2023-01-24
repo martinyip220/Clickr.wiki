@@ -9,7 +9,7 @@ Apertr is a an image hosting and sharing site. Share your views with the world t
 
 ## Photos
 
-* Logged in users are able to view all photos that exist on the explore page. 
+* Users of the site are able to view all photos that exist on the explore page regardless of their logged in status. 
 * Logged in users are able to create their own photo post.
 * Created photos are automatically added to the explore page for other viewers to see.
 * Logged in users are able to edit photo posts if they are the owner of the photo.
@@ -43,3 +43,8 @@ Apertr is a an image hosting and sharing site. Share your views with the world t
 * Logged in users are able to click on a button to add that photo to their "favorites" album.
 * Logged in users are able to remove a photo from their "favorites" album by clicking on a button. 
 * Favorites album will display all the photos the user favorited.
+
+## Search
+
+* Users of the site are able to use the search bar located on the top middle of the page to browse for photos matching the search results.
+* Don't need to be a logged in user to use the search feature.
