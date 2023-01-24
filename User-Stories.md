@@ -40,7 +40,7 @@
 
 ## Viewing Photos
 
-* As a logged in user, I would like to be able to view all photos in the `/explore` page.
+* As a user, I would like to be able to view all photos in the `/explore` page regardless of logged in status.
   * While on the `/explore` page, I can click photos that would redirect me to that photo's page. 
     * So that I can view the page and perform other actions as needed.
 
@@ -69,8 +69,8 @@
 
 ## Viewing Photos
 
-* As a logged in user, I would like to be able to view all photos in the `/albums` page.
-  * While on the `/albums` page, I can click on an album that would redirect me to that album's page. 
+* As a logged in user, I would like to be able to view all photos in my `/albums` page.
+  * While on the `/albums` page, I can click on a specific album that would redirect me to that `/albums/albumId` page. 
     * So that I can view the contents of the album.
 
 ## Creating Albums
