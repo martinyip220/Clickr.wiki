@@ -1,4 +1,4 @@
-Apertr is a an image hosting and sharing site. Share your views with the world today!
+Clickr is a an image hosting and sharing site. Share your views with the world today!
 
 ## New account creation, login, log out, and guest/demo log in
 
