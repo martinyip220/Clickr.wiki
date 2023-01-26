@@ -4,4 +4,5 @@ Clickr is a an image hosting and sharing site. Share your views with the world t
 
 ## [Database Schema](https://github.com/martinyip220/Clickr/wiki/Database-Schema)
 ## [MVP Features](https://github.com/martinyip220/Clickr/wiki/User-Stories)
+## [User Stories](https://github.com/martinyip220/Clickr/wiki/User-Stories)
 ## [Wireframes](https://github.com/martinyip220/Clickr/wiki/Wireframes)
